@@ -73,4 +73,3 @@ MISMATCH_DELAY = 1.0      # temps pendant lequel deux cartes différentes resten
 MESSAGE_DURATION = 1.6    # durée d'affichage d'un message (carte spéciale, etc.)
 SPECIAL_FLASH_DURATION = 0.8   # durée d'affichage d'une carte spéciale retournée
 END_DELAY = 1.0           # pause avant l'écran de fin
-

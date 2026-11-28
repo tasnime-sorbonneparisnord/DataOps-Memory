@@ -78,7 +78,12 @@ def test_wrap_text_keeps_a_short_text_on_one_line(font):
     assert wrap_text("Café", font, 200) == ["Café"]
 
 
-@pytest.mark.parametrize("seconds, expected", [(90, "01:30"), (59.2, "01:00"), (0, "00:00"), (-3, "00:00")])
+@pytest.mark.parametrize("seconds, expected", [
+    (90, "01:30"),
+    (59.2, "01:00"),
+    (0, "00:00"),
+    (-3, "00:00"),
+])
 def test_format_time(seconds, expected):
     assert format_time(seconds) == expected
 
@@ -167,8 +172,11 @@ def test_english_incidents_match_the_french_ones():
     from ui.settings import INCIDENTS_EN_FILE, INCIDENTS_FILE
     import json
 
-    french_ids = [entry["pair_id"] for entry in json.load(open(INCIDENTS_FILE, encoding="utf-8"))]
-    english_ids = [entry["pair_id"] for entry in json.load(open(INCIDENTS_EN_FILE, encoding="utf-8"))]
+    def load_pair_ids(path):
+        with open(path, encoding="utf-8") as file:
+            return [entry["pair_id"] for entry in json.load(file)]
+    french_ids = load_pair_ids(INCIDENTS_FILE)
+    english_ids = load_pair_ids(INCIDENTS_EN_FILE)
     assert french_ids == english_ids
     assert len(IncidentLibrary.from_json(INCIDENTS_EN_FILE)) == len(french_ids)
 
@@ -220,7 +228,9 @@ def test_slider_buttons_change_the_value_by_steps_and_stay_in_range():
 
     changes = []
     slider = Slider((0, 0, 430, 40), 95, changes.append)
-    click = lambda rect: pygame.event.Event(pygame.MOUSEBUTTONDOWN, button=1, pos=rect.center)
+
+    def click(rect):
+        return pygame.event.Event(pygame.MOUSEBUTTONDOWN, button=1, pos=rect.center)
 
     slider.handle_event(click(slider.plus_rect))
     assert slider.value == 100 and changes == [100]

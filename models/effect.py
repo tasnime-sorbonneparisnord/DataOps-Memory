@@ -21,4 +21,5 @@ class CardEffect:
         """Tells whether the effect changes the timer."""
         return self.seconds_delta != 0
 
+
 NO_EFFECT = CardEffect(seconds_delta=0)
