@@ -9,7 +9,6 @@ from ui.screens.page import CENTER_X, MenuPage
 PANEL_RECT = pygame.Rect(CENTER_X - 470, 150, 940, 480)
 
 
-
 class RulesScreen(MenuPage):
     """Affiche les règles numérotées dans un cadre doré."""
 

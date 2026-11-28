@@ -130,7 +130,8 @@ def test_each_draw_creates_new_hidden_cards():
 
     assert not second.incident.is_matched()
     assert not second.solution.is_matched()
-    
+
+
 def test_duplicate_pair_ids_rejected():
     entries = make_entries(2) + make_entries(1)
 

@@ -143,5 +143,3 @@ class MenuScreen(Screen):
                               COLORS["title"], center=(CENTER_X + 45, 105 + offset))
             draw_database_icon(surface, (title.left - 55, title.centery), 70, COLORS["title"],
                                COLORS["background_top"])
-
-
