@@ -334,7 +334,7 @@ For further details, see [`scala/README.md`](scala/README.md).
 
 | Resource | Source | License |
 |---|---|---|
-| Characters and backgrounds | in Krita for this project | Created by the team |
+| Characters and backgrounds | downloaded from Krita for this project | Created by the team |
 | Logo | Designed in Adobe Illustrator for this project | Created by the team |
 | Screen design | he screens were designed directly in Pygame code, then refined by playtesting the game. | Created by the team |
 | Intro video | Generated with Gemini (Veo), then split into frames with ffmpeg | — |
