@@ -87,6 +87,14 @@ This package contains the Pygame presentation layer:
 
 The graphical interface uses the game logic without duplicating its rules.
 
+### Key technical choices
+
+- **Logic separated from the interface:** the game rules (`game/`, `models/`) do not use Pygame, so they can be tested without a window and reused by the console version.
+- **Dependency injection:** `main.py` creates the data objects and passes them to `App`; the interface never reads files itself.
+- **Content in JSON:** incidents are stored in `data/` instead of the code, so new incidents can be added without changing the program.
+- **Abstract classes and polymorphism:** `Card` and `Screen` define common contracts, so a new card or screen is added as a subclass.
+- **Pygame:** simple 2D library, enough for a card game, with no external engine to install.
+
 ## 5. Clean Code Practices
 
 The project aims to produce code that is readable, maintainable, reusable and easy to extend.
@@ -229,6 +237,11 @@ DataOps-Memory/
 ├── README.md
 └── .gitignore
 ```
+## Prerequisites
+
+- Python 3.10 or later (tested with 3.10 and 3.12)
+- pip
+- Optional, for the Scala extension only: Scala 3 and scala-cli
 
 ## 9. Installation and Execution
 
