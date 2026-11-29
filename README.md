@@ -237,12 +237,6 @@ DataOps-Memory/
 ├── README.md
 └── .gitignore
 ```
-## Prerequisites
-
-- Python 3.10 or later (tested with 3.10 and 3.12)
-- pip
-- Optional, for the Scala extension only: Scala 3 and scala-cli
-
 ## 9. Installation and Execution
 
 ### 9.1 Clone the Repository
