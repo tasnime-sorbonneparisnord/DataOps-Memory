@@ -336,7 +336,7 @@ For further details, see [`scala/README.md`](scala/README.md).
 |---|---|---|
 | Characters and backgrounds | Drawn in Krita for this project | Created by the team |
 | Logo | Designed in Adobe Illustrator for this project | Created by the team |
-| Screen mockups | Designed in Figma (design stage only, not included in the game) | Created by the team |
+| Screen design | he screens were designed directly in Pygame code, then refined by playtesting the game. | Created by the team |
 | Intro video | Generated with Gemini (Veo), then split into frames with ffmpeg | — |
 | Icons | [Lucide](https://lucide.dev), see `assets/icons/SOURCES.md` | ISC |
 | Font | Luckiest Guy, [Google Fonts](https://fonts.google.com/specimen/Luckiest+Guy) | Apache 2.0 |
